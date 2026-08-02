@@ -1,2 +1,6 @@
-# EsperantoPlus
+## EsperantoPlus
 一个简单，有用的世界语输入法，采用创新性的输入方式，不再依赖前导符号+字母的传统格式，还可以通过ESC随时开关。
+# 警告
+本项目已经过时，不再更新，如有自定义按键需求请看[KeyHooker](https://github.com/mqymwb1009/KeyHooker)。
+## 免责声明
+本程序及说明全部为AI编写，如果出现任何问题，请提issue，对使用者造成的的任何影响作者均不负责！
